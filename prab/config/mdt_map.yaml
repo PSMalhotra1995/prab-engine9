@@ -1,0 +1,27 @@
+
+neuro_oncology:
+  indications:
+    - brain tumour
+    - metastasis
+    - glioma
+skull_base:
+  indications:
+    - cpa
+    - petroclival
+    - anterior skull base
+pituitary:
+  indications:
+    - pituitary
+    - sellar
+    - suprasellar
+vascular:
+  indications:
+    - aneurysm
+    - avm
+    - cavernoma
+complex_spine:
+  indications:
+    - deformity
+    - mscc
+    - vertebral tumour
+    - complex revision
